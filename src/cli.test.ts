@@ -1,7 +1,13 @@
 import { expect, it } from "@effect/vitest";
 import { captureRun } from "@optique/testing/run";
+import { Effect, Layer } from "effect";
 
-import { cli, cliOptions } from "./cli.ts";
+import { cliOptions, makeCli } from "./cli.ts";
+import { Gh } from "./services/gh.ts";
+
+// Nothing here reaches GitHub, so any use of the service is a bug.
+const context = Effect.context<Gh>().pipe(Effect.provide(Layer.mock(Gh, {})), Effect.runSync);
+const cli = makeCli(context);
 
 const runCli = (...args: ReadonlyArray<string>) =>
   captureRun(cli, { ...cliOptions, args, colors: false, maxWidth: 100 });
