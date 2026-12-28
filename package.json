@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "build": "bun compile --production ./src/index.ts --outfile ~/.local/bin/cli-example",
+    "check": "bun run typecheck && bun run lint && oxfmt --check && bun run test",
     "dev": "bun run ./src/index.ts",
     "format": "oxfmt",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "prepare": "effect-tsgo patch --no-typescript --oxlint --tsrs",
-    "test": "bun test",
+    "test": "vitest run",
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
@@ -24,6 +25,7 @@
     "@cloudflare/oxlint-config": "^0.3.0",
     "@effect/tsgo": "^0.79.0",
     "@effect/vitest": "4.2.1",
+    "@optique/testing": "^1.4.0",
     "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "oxfmt": "^0.84.0",

@@ -15,6 +15,7 @@
         "@cloudflare/oxlint-config": "^0.3.0",
         "@effect/tsgo": "^0.79.0",
         "@effect/vitest": "4.2.1",
+        "@optique/testing": "^1.4.0",
         "@types/bun": "^1.5.0",
         "@types/node": "^26.6.12",
         "oxfmt": "^0.84.0",
@@ -61,9 +62,13 @@
 
     "@optique/core": ["@optique/core@1.4.0", "", {}, "sha512-ERjwixdopjgnHDX/E+nC/549QXWjWr7hnerw0v9+jdtYZBE9wq7uiPraE82ZDa0jLFECxO9umPz2wwaPG09z/g=="],
 
+    "@optique/discover": ["@optique/discover@1.4.0", "", { "dependencies": { "@optique/core": "1.4.0", "@optique/run": "1.4.0" }, "bin": { "optique-discover": "./dist/cli.js" } }, "sha512-MW/wGDqVgBdmddcBD2xvqKfqVeaxxWqMPg1Y1ZpL65epmgVoakEG2FF6QEq6TtlfP5WPWt7200X/xlqOIEhGJg=="],
+
     "@optique/run": ["@optique/run@1.4.0", "", { "dependencies": { "@optique/core": "1.4.0" } }, "sha512-jJzUP2B4meOVwpqAuWTskHiul/9gq2nhkWcltmOxJWJAaAvezXSLMc1/4q34LvakedKgERbByJn1d0MYe/Ft4A=="],
 
     "@optique/standard-schema": ["@optique/standard-schema@1.4.0", "", { "dependencies": { "@optique/core": "1.4.0" }, "peerDependencies": { "@standard-schema/spec": "^1.1.0" } }, "sha512-Sh/aOGtg+W2LOHwZRMzLozuU83K/6J4ePqLgVGvhMc24Uwqc0b35cKMCinnaeMT2/ckEb+F+rE6RBEidWUeudw=="],
+
+    "@optique/testing": ["@optique/testing@1.4.0", "", { "dependencies": { "@optique/core": "1.4.0", "@optique/discover": "1.4.0", "@optique/run": "1.4.0" } }, "sha512-rT7pCmcKnW2r3e7vh3D29IUcnyOY3Z8+ajvKoYwtsDdLXPQynHQ1v5+NQqTPaPs0dJdRA/Cz9/eAVuMzCcVA2A=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.163.0", "", {}, "sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w=="],
 
