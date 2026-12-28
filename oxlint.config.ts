@@ -10,7 +10,7 @@ export default defineConfig({
   extends: [cloudflare, style, strict],
   options: { typeAware: true, typeCheck: true },
   env: cloudflare.env,
-  ignorePatterns: [...cloudflare.ignorePatterns, "solutions/**", "scripts/**"],
+  ignorePatterns: [...cloudflare.ignorePatterns],
   rules: {
     // Many Effect v4 modules (http-api, crypto, jose, sql-pg, platform-bun) are
     // still marked unstable; using them is intentional.
